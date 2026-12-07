@@ -2,7 +2,7 @@
 
 # End-to-end B2B attribution: from web form to Google Ads bidding
 
-> MarTech/RevOps case study. The company is referred to as **Empresa Exemplo** (a fictitious name). Every piece of code, field name, table, domain and ID in this repository is illustrative; no real data is published.
+> MarTech/RevOps case study. The company is referred to as **Empresa Exemplo** (a fictitious name). Every piece of code, field name, table, domain and ID in this repository is illustrative; results appear only as technical indicators, with no volumes, values or data that identify the company.
 >
 > Portuguese is the primary language of this repository: code comments and SQL are in Portuguese, and this page and [`docs/en/`](docs/en/) are the English version.
 

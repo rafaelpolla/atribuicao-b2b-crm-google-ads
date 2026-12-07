@@ -2,7 +2,7 @@
 
 # Atribuição ponta a ponta B2B: do formulário ao lance do Google Ads
 
-> Case de MarTech/RevOps. A empresa é tratada como **Empresa Exemplo** (nome fictício). Todo código, nome de campo, tabela, domínio e ID deste repositório é ilustrativo; nenhum dado real é publicado.
+> Case de MarTech/RevOps. A empresa é tratada como **Empresa Exemplo** (nome fictício). Todo código, nome de campo, tabela, domínio e ID deste repositório é ilustrativo; os resultados aparecem só como indicadores técnicos, sem volumes, valores ou dados que identifiquem a empresa.
 
 Arquitetura que liga **site → CRM (Salesforce) → data warehouse (BigQuery) → Google Ads**, para que a mídia paga aprenda com o que acontece no funil de vendas, e não só com o envio de formulário.
 
