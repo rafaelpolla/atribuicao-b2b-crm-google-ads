@@ -1,0 +1,61 @@
+<!--
+  Formulário Web-to-Lead de exemplo (anonimizado).
+  Os "name" dos campos ocultos seguem o CONFIG.fieldMap de captura-atribuicao.js.
+  Troque a action, o oid e os nomes de campos pelos do seu CRM.
+-->
+<form id="lead-form" action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8" method="POST">
+  <input type="hidden" name="oid" value="ORG_ID_AQUI">
+  <input type="hidden" name="retURL" value="https://www.example.com/confirmacao">
+
+  <!-- Dados do contato -->
+  <input name="first_name" placeholder="Nome" required>
+  <input name="last_name" placeholder="Sobrenome" required>
+  <input name="email" type="email" placeholder="E-mail corporativo" required>
+  <input name="mobile" placeholder="Celular" required>
+  <input name="company" placeholder="Empresa" required>
+  <input name="crm_cnpj" placeholder="CNPJ" required>
+
+  <!-- Atribuição: preenchidos pelo script -->
+  <input type="hidden" name="crm_utm_source">
+  <input type="hidden" name="crm_utm_medium">
+  <input type="hidden" name="crm_utm_campaign">
+  <input type="hidden" name="crm_utm_term">
+  <input type="hidden" name="crm_utm_content">
+  <input type="hidden" name="crm_gclid">
+  <input type="hidden" name="crm_conversion_url">
+  <input type="hidden" name="lead_source" value="">      <!-- ex.: value="Indicação de parceiro" é preservado -->
+  <input type="hidden" name="crm_tipo_entrada" value="Inbound">
+  <input type="hidden" name="crm_uf">                    <!-- enriquecido pela consulta de CNPJ -->
+  <input type="hidden" name="crm_consentimento">
+
+  <!-- Honeypot anti-spam: humanos não veem, bots preenchem -->
+  <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px">
+
+  <!-- reCAPTCHA omitido -->
+  <button type="submit">Falar com especialista</button>
+</form>
+
+<script>
+  (function () {
+    var FALLBACK_URL = 'https://script.google.com/macros/s/ID_DO_WEBHOOK/exec';
+    var form = document.getElementById('lead-form');
+    var sending = false;
+
+    form.addEventListener('submit', function (e) {
+      if (form.website.value) { e.preventDefault(); return; }   // honeypot
+      if (sending) { e.preventDefault(); return; }               // trava de duplo envio
+      sending = true;
+
+      // 1) dados do usuário para conversões otimizadas (GTM)
+      if (window.pushUserData) window.pushUserData(form);
+
+      // 2) cópia de segurança antes do envio ao CRM
+      var data = new FormData(form);
+      data.delete('website');
+      data.append('aba', 'leads_site');
+      navigator.sendBeacon && navigator.sendBeacon(FALLBACK_URL, data);
+
+      // 3) o formulário segue normalmente para o CRM
+    });
+  })();
+</script>

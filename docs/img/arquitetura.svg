@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="836" viewBox="0 0 1600 836">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1F5FAD"/></marker></defs>
+<rect width="1600" height="836" fill="#FFFFFF"/>
+<text x="60" y="72" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:36px;font-weight:700" fill="#0B2545" text-anchor="start">Atribuição ponta a ponta B2B</text>
+<text x="60" y="108" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:18px;font-weight:400" fill="#5F6B7A" text-anchor="start">Do formulário ao lance do Google Ads: o funil de vendas retroalimenta a mídia todos os dias</text>
+<rect x="60" y="150" width="335" height="455" rx="14" fill="#F2F4F7" stroke="#C9D3DF"/>
+<circle cx="90" cy="184" r="15" fill="#1F5FAD"/>
+<text x="90" y="190" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:16px;font-weight:700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="116" y="191" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:21px;font-weight:700" fill="#0B2545" text-anchor="start">Site</text>
+<rect x="78" y="220.0" width="299" height="66" rx="9" fill="#FFFFFF" stroke="#C9D3DF"/>
+<rect x="78" y="220.0" width="5" height="66" rx="2" fill="#4A7FC1"/>
+<text x="96" y="248.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:16px;font-weight:600" fill="#0B2545" text-anchor="start">Anúncio / link</text>
+<text x="96" y="271.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:14px;font-weight:400" fill="#5F6B7A" text-anchor="start">UTM + GCLID na URL</text>
+<rect x="78" y="319.0" width="299" height="66" rx="9" fill="#FFFFFF" stroke="#C9D3DF"/>
+<rect x="78" y="319.0" width="5" height="66" rx="2" fill="#4A7FC1"/>
+<text x="96" y="347.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:16px;font-weight:600" fill="#0B2545" text-anchor="start">Motor de atribuição</text>
+<text x="96" y="370.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:14px;font-weight:400" fill="#5F6B7A" text-anchor="start">cookies first-party, com consentimento</text>
+<rect x="78" y="418.0" width="299" height="66" rx="9" fill="#FFFFFF" stroke="#C9D3DF"/>
+<rect x="78" y="418.0" width="5" height="66" rx="2" fill="#4A7FC1"/>
+<text x="96" y="446.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:16px;font-weight:600" fill="#0B2545" text-anchor="start">Formulário Web-to-Lead</text>
+<text x="96" y="469.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:14px;font-weight:400" fill="#5F6B7A" text-anchor="start">campos ocultos + fallback</text>
+<rect x="78" y="517.0" width="299" height="66" rx="9" fill="#FFFFFF" stroke="#C9D3DF"/>
+<rect x="78" y="517.0" width="5" height="66" rx="2" fill="#4A7FC1"/>
+<text x="96" y="545.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:16px;font-weight:600" fill="#0B2545" text-anchor="start">Google Tag Manager</text>
+<text x="96" y="568.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:14px;font-weight:400" fill="#5F6B7A" text-anchor="start">Consent Mode v2 e tags de conversão</text>
+<line x1="399" y1="377.5" x2="437" y2="377.5" stroke="#1F5FAD" stroke-width="3" marker-end="url(#a)"/>
+<rect x="441" y="150" width="335" height="455" rx="14" fill="#F2F4F7" stroke="#C9D3DF"/>
+<circle cx="471" cy="184" r="15" fill="#1F5FAD"/>
+<text x="471" y="190" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:16px;font-weight:700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="497" y="191" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:21px;font-weight:700" fill="#0B2545" text-anchor="start">CRM</text>
+<rect x="459" y="220.0" width="299" height="66" rx="9" fill="#FFFFFF" stroke="#C9D3DF"/>
+<rect x="459" y="220.0" width="5" height="66" rx="2" fill="#4A7FC1"/>
+<text x="477" y="248.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:16px;font-weight:600" fill="#0B2545" text-anchor="start">Salesforce</text>
+<text x="477" y="271.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:14px;font-weight:400" fill="#5F6B7A" text-anchor="start">fonte da verdade do funil</text>
+<rect x="459" y="319.0" width="299" height="66" rx="9" fill="#FFFFFF" stroke="#C9D3DF"/>
+<rect x="459" y="319.0" width="5" height="66" rx="2" fill="#4A7FC1"/>
+<text x="477" y="347.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:16px;font-weight:600" fill="#0B2545" text-anchor="start">Campos de atribuição</text>
+<text x="477" y="370.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:14px;font-weight:400" fill="#5F6B7A" text-anchor="start">UTMs, GCLID, URL de conversão</text>
+<rect x="459" y="418.0" width="299" height="66" rx="9" fill="#FFFFFF" stroke="#C9D3DF"/>
+<rect x="459" y="418.0" width="5" height="66" rx="2" fill="#4A7FC1"/>
+<text x="477" y="446.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:16px;font-weight:600" fill="#0B2545" text-anchor="start">Lead</text>
+<text x="477" y="469.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:14px;font-weight:400" fill="#5F6B7A" text-anchor="start">origem padronizada pelo script</text>
+<rect x="459" y="517.0" width="299" height="66" rx="9" fill="#FFFFFF" stroke="#C9D3DF"/>
+<rect x="459" y="517.0" width="5" height="66" rx="2" fill="#4A7FC1"/>
+<text x="477" y="545.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:16px;font-weight:600" fill="#0B2545" text-anchor="start">Oportunidade</text>
+<text x="477" y="568.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:14px;font-weight:400" fill="#5F6B7A" text-anchor="start">ganho ou perda + motivo</text>
+<line x1="780" y1="377.5" x2="818" y2="377.5" stroke="#1F5FAD" stroke-width="3" marker-end="url(#a)"/>
+<rect x="822" y="150" width="335" height="455" rx="14" fill="#F2F4F7" stroke="#C9D3DF"/>
+<circle cx="852" cy="184" r="15" fill="#1F5FAD"/>
+<text x="852" y="190" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:16px;font-weight:700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="878" y="191" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:21px;font-weight:700" fill="#0B2545" text-anchor="start">Dados</text>
+<rect x="840" y="220.0" width="299" height="66" rx="9" fill="#FFFFFF" stroke="#C9D3DF"/>
+<rect x="840" y="220.0" width="5" height="66" rx="2" fill="#4A7FC1"/>
+<text x="858" y="248.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:16px;font-weight:600" fill="#0B2545" text-anchor="start">PostgreSQL → Airflow</text>
+<text x="858" y="271.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:14px;font-weight:400" fill="#5F6B7A" text-anchor="start">sincronização ~30 min</text>
+<rect x="840" y="319.0" width="299" height="66" rx="9" fill="#FFFFFF" stroke="#C9D3DF"/>
+<rect x="840" y="319.0" width="5" height="66" rx="2" fill="#4A7FC1"/>
+<text x="858" y="347.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:16px;font-weight:600" fill="#0B2545" text-anchor="start">BigQuery</text>
+<text x="858" y="370.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:14px;font-weight:400" fill="#5F6B7A" text-anchor="start">marts de leads e oportunidades</text>
+<rect x="840" y="418.0" width="299" height="66" rx="9" fill="#FFFFFF" stroke="#C9D3DF"/>
+<rect x="840" y="418.0" width="5" height="66" rx="2" fill="#4A7FC1"/>
+<text x="858" y="446.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:16px;font-weight:600" fill="#0B2545" text-anchor="start">Views de conversão</text>
+<text x="858" y="469.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:14px;font-weight:400" fill="#5F6B7A" text-anchor="start">limpeza, E.164, janela 85 dias</text>
+<rect x="840" y="517.0" width="299" height="66" rx="9" fill="#FFFFFF" stroke="#C9D3DF"/>
+<rect x="840" y="517.0" width="5" height="66" rx="2" fill="#4A7FC1"/>
+<text x="858" y="545.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:16px;font-weight:600" fill="#0B2545" text-anchor="start">Views de público</text>
+<text x="858" y="568.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:14px;font-weight:400" fill="#5F6B7A" text-anchor="start">classe por pessoa e motivo</text>
+<line x1="1161" y1="377.5" x2="1199" y2="377.5" stroke="#1F5FAD" stroke-width="3" marker-end="url(#a)"/>
+<rect x="1203" y="150" width="335" height="455" rx="14" fill="#F2F4F7" stroke="#C9D3DF"/>
+<circle cx="1233" cy="184" r="15" fill="#1F5FAD"/>
+<text x="1233" y="190" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:16px;font-weight:700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="1259" y="191" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:21px;font-weight:700" fill="#0B2545" text-anchor="start">Google Ads</text>
+<rect x="1221" y="220.0" width="299" height="66" rx="9" fill="#FFFFFF" stroke="#C9D3DF"/>
+<rect x="1221" y="220.0" width="5" height="66" rx="2" fill="#4A7FC1"/>
+<text x="1239" y="248.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:16px;font-weight:600" fill="#0B2545" text-anchor="start">Data Manager</text>
+<text x="1239" y="271.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:14px;font-weight:400" fill="#5F6B7A" text-anchor="start">importação diária, SHA-256</text>
+<rect x="1221" y="319.0" width="299" height="66" rx="9" fill="#FFFFFF" stroke="#C9D3DF"/>
+<rect x="1221" y="319.0" width="5" height="66" rx="2" fill="#4A7FC1"/>
+<text x="1239" y="347.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:16px;font-weight:600" fill="#0B2545" text-anchor="start">Conversões offline</text>
+<text x="1239" y="370.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:14px;font-weight:400" fill="#5F6B7A" text-anchor="start">lead qualificado · venda c/ valor</text>
+<rect x="1221" y="418.0" width="299" height="66" rx="9" fill="#FFFFFF" stroke="#C9D3DF"/>
+<rect x="1221" y="418.0" width="5" height="66" rx="2" fill="#4A7FC1"/>
+<text x="1239" y="446.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:16px;font-weight:600" fill="#0B2545" text-anchor="start">Customer Match</text>
+<text x="1239" y="469.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:14px;font-weight:400" fill="#5F6B7A" text-anchor="start">4 listas de exclusão e observação</text>
+<rect x="1221" y="517.0" width="299" height="66" rx="9" fill="#E6EEF8" stroke="#C9D3DF"/>
+<rect x="1221" y="517.0" width="5" height="66" rx="2" fill="#4A7FC1"/>
+<text x="1239" y="545.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:16px;font-weight:600" fill="#0B2545" text-anchor="start">Lances</text>
+<text x="1239" y="568.0" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:14px;font-weight:400" fill="#5F6B7A" text-anchor="start">otimizados por qualidade</text>
+<path d="M1370.5,609 V653 H227.5 V615" fill="none" stroke="#1F5FAD" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#a)"/>
+<rect x="500.0" y="638" width="600" height="30" rx="15" fill="#FFFFFF"/>
+<text x="800.0" y="659" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:16px;font-weight:600" fill="#1F5FAD" text-anchor="middle">Retroalimentação diária: a mídia aprende quem vira oportunidade e venda</text>
+<rect x="60.0" y="700" width="352.0" height="96" rx="12" fill="#0B2545"/>
+<text x="82.0" y="738" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:25px;font-weight:700" fill="#FFFFFF" text-anchor="start">0% → 94–99%</text>
+<text x="82.0" y="770" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:15px;font-weight:500" fill="#C9D8EE" text-anchor="start">GCLID nos leads de Google Ads</text>
+<rect x="436.0" y="700" width="352.0" height="96" rx="12" fill="#0B2545"/>
+<text x="458.0" y="738" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:25px;font-weight:700" fill="#FFFFFF" text-anchor="start">82% → 99,6%</text>
+<text x="458.0" y="770" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:15px;font-weight:500" fill="#C9D8EE" text-anchor="start">UTM preenchida</text>
+<rect x="812.0" y="700" width="352.0" height="96" rx="12" fill="#0B2545"/>
+<text x="834.0" y="738" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:25px;font-weight:700" fill="#FFFFFF" text-anchor="start">≈ 2×</text>
+<text x="834.0" y="770" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:15px;font-weight:500" fill="#C9D8EE" text-anchor="start">Lead → oportunidade, mesma verba</text>
+<rect x="1188.0" y="700" width="352.0" height="96" rx="12" fill="#0B2545"/>
+<text x="1210.0" y="738" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:25px;font-weight:700" fill="#FFFFFF" text-anchor="start">Sync diária</text>
+<text x="1210.0" y="770" style="font-family:Inter,'DejaVu Sans',sans-serif;font-size:15px;font-weight:500" fill="#C9D8EE" text-anchor="start">2 conversões e 4 listas, antes manuais</text>
+</svg>

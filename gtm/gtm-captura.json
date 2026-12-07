@@ -1,0 +1,1269 @@
+{
+  "exportFormatVersion": 2,
+  "exportTime": "2026-01-01 00:00:00",
+  "containerVersion": {
+    "path": "accounts/0000000000/containers/000000000/versions/0",
+    "accountId": "0000000000",
+    "containerId": "000000000",
+    "containerVersionId": "0",
+    "name": "Captura de atribuição e conversões (versão de portfólio)",
+    "description": "Export parcial e anonimizado: só tags, acionadores e variáveis de captura, dados do usuário e conversão.",
+    "container": {
+      "path": "accounts/0000000000/containers/000000000",
+      "accountId": "0000000000",
+      "containerId": "000000000",
+      "name": "Empresa Exemplo - Site",
+      "publicId": "GTM-XXXXXXX",
+      "usageContext": [
+        "WEB"
+      ]
+    },
+    "tag": [
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "tagId": "1",
+        "name": "GA4 - Tag do Google",
+        "type": "googtag",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "tagId",
+            "value": "{{Constant - GA4 ID}}"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "configSettingsVariable",
+            "value": "{{GA4 - Configurações Compartilhadas}}"
+          }
+        ],
+        "firingTriggerId": [
+          "2147479573"
+        ],
+        "blockingTriggerId": [
+          "5"
+        ],
+        "tagFiringOption": "ONCE_PER_EVENT",
+        "consentSettings": {
+          "consentStatus": "NOT_NEEDED"
+        }
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "tagId": "2",
+        "name": "Vinculador de Conversões",
+        "type": "gclidw",
+        "parameter": [
+          {
+            "type": "BOOLEAN",
+            "key": "enableCrossDomain",
+            "value": "true"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "enableUrlPassthrough",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "linkerDomains",
+            "value": "example.com, example.net"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "enableCookieOverrides",
+            "value": "false"
+          }
+        ],
+        "firingTriggerId": [
+          "2147479553"
+        ],
+        "blockingTriggerId": [
+          "5"
+        ],
+        "tagFiringOption": "ONCE_PER_EVENT",
+        "consentSettings": {
+          "consentStatus": "NOT_NEEDED"
+        }
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "tagId": "3",
+        "name": "GA4 - Event - Generate Lead",
+        "type": "gaawe",
+        "parameter": [
+          {
+            "type": "BOOLEAN",
+            "key": "sendEcommerceData",
+            "value": "false"
+          },
+          {
+            "type": "LIST",
+            "key": "eventSettingsTable",
+            "list": [
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "conversion_lp"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{JS - Session Landing Page}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "page_location"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{Page URL}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "conversion_page"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - form_location}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "ft_utm_source"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{Cookie - First UTM Source}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "ft_utm_medium"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{Cookie - First UTM Medium}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "ft_utm_campaign"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{Cookie - First UTM Campaign}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "ft_utm_term"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{Cookie - First UTM Term}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "ft_utm_content"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{Cookie - First UTM Content}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "user_data"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{UPD - Dados Fornecidos pelo Usuário - Formulários}}"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "eventName",
+            "value": "generate_lead"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "measurementIdOverride",
+            "value": "{{Constant - GA4 ID}}"
+          }
+        ],
+        "firingTriggerId": [
+          "3"
+        ],
+        "blockingTriggerId": [
+          "5",
+          "8",
+          "4"
+        ],
+        "tagFiringOption": "ONCE_PER_EVENT",
+        "consentSettings": {
+          "consentStatus": "NOT_NEEDED"
+        }
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "tagId": "4",
+        "name": "Útil - Salvar URL da LP no Cookie",
+        "type": "html",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "html",
+            "value": "<script>\n  (function() {\n    var cookieName = \"attr_lp\";\n    var pagePath = {{Page Path}};\n    var expires = new Date();\n    expires.setTime(expires.getTime() + (30 * 60 * 1000)); // Expira em 30 minutos\n    document.cookie = cookieName + \"=\" + pagePath + \";expires=\" + expires.toUTCString() + \";path=/\";\n  })();\n</script>"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "supportDocumentWrite",
+            "value": "false"
+          }
+        ],
+        "firingTriggerId": [
+          "1"
+        ],
+        "blockingTriggerId": [
+          "5",
+          "4"
+        ],
+        "teardownTag": [
+          {
+            "tagName": "Útil - Set Session Initialized Cookie",
+            "stopTeardownOnFailure": true
+          }
+        ],
+        "tagFiringOption": "ONCE_PER_EVENT",
+        "consentSettings": {
+          "consentStatus": "NEEDED",
+          "consentType": {
+            "type": "LIST",
+            "list": [
+              {
+                "type": "TEMPLATE",
+                "value": "analytics_storage"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "tagId": "5",
+        "name": "Útil - Salvar Cookie de Tráfego Interno",
+        "type": "html",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "html",
+            "value": "<script>\n  (function() {\n    var cookieName = \"int_flag\";\n    var cookieValue = \"internal\";\n    var expires = new Date();\n    expires.setTime(expires.getTime() + (365 * 24 * 60 * 60 * 1000)); // Expira em 1 ano\n    document.cookie = cookieName + \"=\" + cookieValue + \";expires=\" + expires.toUTCString() + \";path=/\";\n    alert(\"Seu navegador foi marcado para exclusão das análises de marketing. Obrigado!\");\n  })();\n</script>"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "supportDocumentWrite",
+            "value": "false"
+          }
+        ],
+        "firingTriggerId": [
+          "2"
+        ],
+        "tagFiringOption": "ONCE_PER_EVENT",
+        "consentSettings": {
+          "consentStatus": "NOT_NEEDED"
+        }
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "tagId": "6",
+        "name": "Útil - Set Session Initialized Cookie",
+        "type": "html",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "html",
+            "value": "<script>\n  document.cookie = \"attr_session=true; path=/; max-age=1800\";\n</script>"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "supportDocumentWrite",
+            "value": "false"
+          }
+        ],
+        "firingTriggerId": [
+          "1"
+        ],
+        "blockingTriggerId": [
+          "5",
+          "4"
+        ],
+        "tagFiringOption": "ONCE_PER_EVENT",
+        "consentSettings": {
+          "consentStatus": "NEEDED",
+          "consentType": {
+            "type": "LIST",
+            "list": [
+              {
+                "type": "TEMPLATE",
+                "value": "analytics_storage"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "tagId": "7",
+        "name": "Útil - Salvar First Touch UTMs no Cookie",
+        "type": "html",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "html",
+            "value": "<script>\n  (function() {\n    // Lista de parâmetros UTM que queremos salvar.\n    var utmParams = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];\n    var cookieExpirationDays = 365; // O cookie durará 1 ano.\n\n    // Função para ler um parâmetro da URL atual.\n    function getQueryParam(param) {\n      var regex = new RegExp('[?&]' + param + '=([^&#]*)');\n      var results = regex.exec(window.location.href);\n      if (results === null) {\n        return '';\n      }\n      return decodeURIComponent(results[1].replace(/\\+/g, ' '));\n    }\n\n    // Função para criar um cookie.\n    function setCookie(name, value, days) {\n      var expires = \"\";\n      if (days) {\n        var date = new Date();\n        date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));\n        expires = \"; expires=\" + date.toUTCString();\n      }\n      document.cookie = name + \"=\" + (value || \"\") + expires + \"; path=/\";\n    }\n\n    // Loop através de cada parâmetro UTM.\n    utmParams.forEach(function(param) {\n      var cookieName = 'ft_' + param;\n      var paramValue = getQueryParam(param);\n      // Se o parâmetro existe na URL e o cookie de primeiro toque AINDA NÃO foi gravado...\n      if (paramValue && !document.cookie.includes(cookieName + '=')) {\n        setCookie(cookieName, paramValue, cookieExpirationDays);\n      }\n    });\n  })();\n</script>"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "supportDocumentWrite",
+            "value": "false"
+          }
+        ],
+        "firingTriggerId": [
+          "2147479553",
+          "7"
+        ],
+        "blockingTriggerId": [
+          "5",
+          "4"
+        ],
+        "tagFiringOption": "ONCE_PER_EVENT",
+        "consentSettings": {
+          "consentStatus": "NEEDED",
+          "consentType": {
+            "type": "LIST",
+            "list": [
+              {
+                "type": "TEMPLATE",
+                "value": "analytics_storage"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "tagId": "8",
+        "name": "Útil - Disparar Evento Consent Update",
+        "type": "html",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "html",
+            "value": "<script>\n  // Espera 1.5 segundos para garantir que o script do site salvou o cookie \"Granted\"\n  setTimeout(function() {\n    window.dataLayer.push({\n      'event': 'consent_granted'\n    });\n  }, 1500);\n</script>"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "supportDocumentWrite",
+            "value": "false"
+          }
+        ],
+        "firingTriggerId": [
+          "6"
+        ],
+        "tagFiringOption": "ONCE_PER_EVENT",
+        "consentSettings": {
+          "consentStatus": "NOT_NEEDED"
+        }
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "tagId": "9",
+        "name": "GAds - Lead - Formulário Site",
+        "type": "awct",
+        "parameter": [
+          {
+            "type": "BOOLEAN",
+            "key": "enableNewCustomerReporting",
+            "value": "false"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "enableConversionLinker",
+            "value": "true"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "enableProductReporting",
+            "value": "false"
+          },
+          {
+            "type": "LIST",
+            "key": "eventSettingsTable",
+            "list": [
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "user_data"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{UPD - Dados Fornecidos pelo Usuário - Formulários}}"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "enableShippingData",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "conversionId",
+            "value": "000000000"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "conversionLabel",
+            "value": "XXXXXXXXXXXXXXXXXXXX"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "rdp",
+            "value": "false"
+          }
+        ],
+        "firingTriggerId": [
+          "3"
+        ],
+        "blockingTriggerId": [
+          "5",
+          "4",
+          "8"
+        ],
+        "consentSettings": {
+          "consentStatus": "NOT_NEEDED"
+        }
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "tagId": "10",
+        "name": "GAds - User-Provided Data - Formulário Site",
+        "type": "awud",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "userDataVariable",
+            "value": "{{UPD - Dados Fornecidos pelo Usuário - Formulários}}"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "enableConversionLinker",
+            "value": "true"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "conversionId",
+            "value": "000000000"
+          }
+        ],
+        "firingTriggerId": [
+          "3"
+        ],
+        "blockingTriggerId": [
+          "5",
+          "8",
+          "4"
+        ],
+        "tagFiringOption": "ONCE_PER_EVENT",
+        "consentSettings": {
+          "consentStatus": "NOT_NEEDED"
+        }
+      }
+    ],
+    "trigger": [
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "triggerId": "1",
+        "name": "Pageview - LPs de Mídia",
+        "type": "PAGEVIEW",
+        "filter": [
+          {
+            "type": "CONTAINS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Page Path}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "confirmacao"
+              },
+              {
+                "type": "BOOLEAN",
+                "key": "negate",
+                "value": "true"
+              }
+            ]
+          },
+          {
+            "type": "CONTAINS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Cookie - Session Initialized}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "true"
+              },
+              {
+                "type": "BOOLEAN",
+                "key": "negate",
+                "value": "true"
+              }
+            ]
+          },
+          {
+            "type": "CONTAINS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Page Path}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "/lp/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "triggerId": "2",
+        "name": "Pageview - Página de Exclusão Interna",
+        "type": "PAGEVIEW",
+        "filter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Page Path}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "/exclusao-interna"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "triggerId": "3",
+        "name": "Event - User Data Submit",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "lead_form_submit"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "triggerId": "4",
+        "name": "Exclusão - Tráfego Interno",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "MATCH_REGEX",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": ".*"
+              }
+            ]
+          }
+        ],
+        "filter": [
+          {
+            "type": "CONTAINS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Cookie - Tipo de Tráfego}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "internal"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "triggerId": "5",
+        "name": "Bloqueio - Ambiente de Staging",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "MATCH_REGEX",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": ".*"
+              }
+            ]
+          }
+        ],
+        "filter": [
+          {
+            "type": "CONTAINS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Page Hostname}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "staging.example.com"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "triggerId": "6",
+        "name": "Click - Botão Aceitar Cookies",
+        "type": "CLICK",
+        "filter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click ID}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "cookie-accept"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "triggerId": "7",
+        "name": "Event - Consent Update Manual",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "consent_granted"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "triggerId": "8",
+        "name": "Exclusão - Leads de eventos",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "lead_form_submit"
+              }
+            ]
+          }
+        ],
+        "filter": [
+          {
+            "type": "CONTAINS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{DLV - form_location}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "/inscricao-evento"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "variable": [
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "variableId": "1",
+        "name": "Cookie - Tipo de Tráfego",
+        "type": "k",
+        "parameter": [
+          {
+            "type": "BOOLEAN",
+            "key": "decodeCookie",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "int_flag"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "variableId": "2",
+        "name": "DLV - user_data.email",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "user_data.email"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "variableId": "3",
+        "name": "DLV - user_data.phone",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "user_data.phone_number"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "variableId": "4",
+        "name": "DLV - user_data.address.first_name",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "user_data.address.first_name"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "variableId": "5",
+        "name": "DLV - user_data.address.last_name",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "user_data.address.last_name"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "variableId": "6",
+        "name": "Undefined Value",
+        "type": "uv",
+        "formatValue": {}
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "variableId": "7",
+        "name": "UPD - Dados Fornecidos pelo Usuário - Formulários",
+        "type": "awec",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "mode",
+            "value": "MANUAL"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "country",
+            "value": "{{Undefined Value}}"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "last_name",
+            "value": "{{DLV - user_data.address.last_name}}"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "phone_number",
+            "value": "{{DLV - user_data.phone}}"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "postal_code",
+            "value": "{{Undefined Value}}"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "first_name",
+            "value": "{{DLV - user_data.address.first_name}}"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "email",
+            "value": "{{DLV - user_data.email}}"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "variableId": "8",
+        "name": "JS - Session Landing Page",
+        "type": "jsm",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "javascript",
+            "value": "function() {\n  var sessionLpKey = 'sessionLandingPage';\n  var sessionLp = sessionStorage.getItem(sessionLpKey);\n  \n  // Se nenhuma landing page foi salva nesta sessão ainda...\n  if (!sessionLp) {\n    // Pega a URL atual e a limpa.\n    var cleanUrl = window.location.href.split('?')[0].split('#')[0];\n    \n    // Salva a URL limpa na memória da sessão.\n    sessionStorage.setItem(sessionLpKey, cleanUrl);\n    \n    // Retorna a URL limpa.\n    return cleanUrl;\n  }\n  \n  // Se já foi salva, apenas retorna o valor guardado.\n  return sessionLp;\n}"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "variableId": "9",
+        "name": "Cookie - Session Initialized",
+        "type": "k",
+        "parameter": [
+          {
+            "type": "BOOLEAN",
+            "key": "decodeCookie",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "attr_session"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "variableId": "10",
+        "name": "DLV - form_location",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "form_location"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "variableId": "11",
+        "name": "GA4 - Configurações Compartilhadas",
+        "type": "gtcs",
+        "parameter": [
+          {
+            "type": "LIST",
+            "key": "configSettingsTable",
+            "list": [
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "traffic_type"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{Cookie - Tipo de Tráfego}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "cookie_flags"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "SameSite=None;Secure"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "variableId": "12",
+        "name": "Cookie - First UTM Source",
+        "type": "k",
+        "parameter": [
+          {
+            "type": "BOOLEAN",
+            "key": "decodeCookie",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "ft_utm_source"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "variableId": "13",
+        "name": "Cookie - First UTM Medium",
+        "type": "k",
+        "parameter": [
+          {
+            "type": "BOOLEAN",
+            "key": "decodeCookie",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "ft_utm_medium"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "variableId": "14",
+        "name": "Cookie - First UTM Campaign",
+        "type": "k",
+        "parameter": [
+          {
+            "type": "BOOLEAN",
+            "key": "decodeCookie",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "ft_utm_campaign"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "variableId": "15",
+        "name": "Cookie - First UTM Term",
+        "type": "k",
+        "parameter": [
+          {
+            "type": "BOOLEAN",
+            "key": "decodeCookie",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "ft_utm_term"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "variableId": "16",
+        "name": "Cookie - First UTM Content",
+        "type": "k",
+        "parameter": [
+          {
+            "type": "BOOLEAN",
+            "key": "decodeCookie",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "ft_utm_content"
+          }
+        ],
+        "formatValue": {}
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "variableId": "17",
+        "name": "Constant - GA4 ID",
+        "type": "c",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "value",
+            "value": "G-XXXXXXXXXX"
+          }
+        ],
+        "formatValue": {}
+      }
+    ],
+    "builtInVariable": [
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "type": "PAGE_URL",
+        "name": "Page URL"
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "type": "PAGE_HOSTNAME",
+        "name": "Page Hostname"
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "type": "PAGE_PATH",
+        "name": "Page Path"
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "type": "EVENT",
+        "name": "Event"
+      },
+      {
+        "accountId": "0000000000",
+        "containerId": "000000000",
+        "type": "CLICK_ID",
+        "name": "Click ID"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+<!--
+  Consent Mode v2: estado padrão "negado".
+  Deve vir no <head>, ANTES do snippet do Google Tag Manager.
+  O banner de cookies chama gtag('consent', 'update', ...) quando a pessoa decide.
+-->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'denied',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+
+  // Exemplo de integração com o banner (aceitar / rejeitar)
+  function onCookieChoice(accepted) {
+    var state = accepted ? 'granted' : 'denied';
+    gtag('consent', 'update', {
+      ad_storage: state,
+      ad_user_data: state,
+      ad_personalization: state,
+      analytics_storage: state
+    });
+    // cookie lido pelo motor de atribuição (CONFIG.consentCookie)
+    document.cookie = 'consent_choice=' + state + ';path=/;max-age=' + 60 * 60 * 24 * 180 + ';SameSite=Lax';
+    if (accepted && typeof window.onAttributionConsent === 'function') {
+      window.onAttributionConsent();
+    }
+  }
+</script>
+<!-- Em seguida: snippet do GTM (GTM-XXXXXXX) -->
