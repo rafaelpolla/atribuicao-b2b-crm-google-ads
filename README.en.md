@@ -146,8 +146,6 @@ Summary; full rationale in [`docs/en/technical-decisions.md`](docs/en/technical-
 
 - [ ] Measure the effect of offline conversions on bidding after the learning period and evaluate value-based bidding.
 - [ ] Reduce attribution loss when prospects convert on another browser or device.
-- [ ] Standardize UTM naming with campaign name or ID.
-- [ ] Measure brand demand incrementality.
 
 ## Repository structure
 

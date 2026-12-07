@@ -144,8 +144,6 @@ Resumo; justificativas completas em [`docs/decisoes-tecnicas.md`](docs/decisoes-
 
 - [ ] Medir o efeito das conversões offline no lance após o período de aprendizado e avaliar o lance por valor.
 - [ ] Reduzir a perda de atribuição quando o prospect converte em outro navegador ou dispositivo.
-- [ ] Padronizar a nomenclatura de UTMs com nome ou ID da campanha.
-- [ ] Medir a incrementalidade da demanda de marca.
 
 ## Estrutura do repositório
 
